@@ -1,0 +1,13 @@
+@PracticeWebApi_HostAddress = http://localhost:5100
+
+# GET {{PracticeWebApi_HostAddress}}/weatherforecast/
+# Accept: application/json
+
+###
+### Page 1
+GET {{PracticeWebApi_HostAddress}}/api/products/All?page=1&pageSize=3
+Accept: application/json
+
+### Page 2
+GET {{PracticeWebApi_HostAddress}}/api/products/All?page=2&pageSize=3
+Accept: application/json
